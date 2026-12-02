@@ -16,8 +16,8 @@ const az = {
     seoTitle: 'Proqram təminatı, veb saytlar və mobil tətbiqlər',
     seoDescription:
       '114xcoders fərdi proqram təminatı, veb saytlar, onlayn mağazalar, mobil tətbiqlər, ERP və CRM sistemləri, Telegram botları hazırlayır, həmçinin UI/UX dizayn, inteqrasiya və texniki dəstək xidmətləri göstərir.',
-    eyebrow: 'Proqram təminatı və İT xidmətləri',
-    title: 'Biznesiniz üçün proqram təminatı hazırlayırıq',
+    eyebrow: 'Proqram təminatı və IT xidmətləri',
+    title: 'Biznesiniz üçün rəqəmsal həllər',
     subtitle:
       'Veb saytlar, mobil tətbiqlər, ERP sistemləri və botlar. İdeyadan işə salınmaya qədər hər mərhələdə yanınızdayıq.',
     why: {
@@ -79,6 +79,13 @@ const az = {
     title: 'Tərəfdaşlarımız',
     lead: 'Bizə etibar edən şirkətlər.',
     seeAll: 'Bütün tərəfdaşlar',
+    eyebrow: 'Etibar Prioritetimizdir',
+    advantagesTitle: 'Üstünlüklərimiz',
+    trust: {
+      certified: { title: 'Sertifikatlı mütəxəssislər', text: 'Proqramçılarımız tanınmış beynəlxalq sertifikatlara malikdir.' },
+      nda: { title: 'Tam məxfilik', text: 'NDA imzalayırıq, kodunuzu və məlumatlarınızı qoruyuruq.' },
+      support: { title: 'Zəmanət və dəstək', text: 'Hər layihəyə xəta düzəlişi zəmanəti və davamlı dəstək daxildir.' },
+    },
     andOthers: 'və digərləri.',
   },
   about: {

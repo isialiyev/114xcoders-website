@@ -1,18 +1,18 @@
 import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Seo from '../components/Seo.jsx';
-import { COMPANY, PARTNERS, SERVICE_KEYS } from '../config.js';
-
+import { COMPANY, SERVICE_KEYS } from '../config.js';
+ 
 export default function Home() {
   const { t } = useTranslation();
   const { lng } = useParams();
   const why = t('home.why.items', { returnObjects: true });
   const steps = t('home.process.steps', { returnObjects: true });
-
+ 
   return (
     <>
       <Seo title={t('home.seoTitle')} description={t('home.seoDescription')} />
-
+ 
       <section className="hero">
         <div className="container">
           <p className="eyebrow">{t('home.eyebrow')}</p>
@@ -26,7 +26,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
+ 
       <section className="section">
         <div className="container">
           <h2>{t('services.title')}</h2>
@@ -41,7 +41,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
+ 
       <section className="section section-alt">
         <div className="container">
           <h2>{t('home.why.title')}</h2>
@@ -55,7 +55,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
+ 
       <section className="section">
         <div className="container">
           <h2>{t('home.process.title')}</h2>
@@ -70,19 +70,21 @@ export default function Home() {
           </ol>
         </div>
       </section>
-
+ 
       <section className="section section-alt">
         <div className="container">
-          <h2>{t('partners.title')}</h2>
-          <div className="partner-strip">
-            {PARTNERS.map((p) => (
-              <span key={p.name}>{p.name}</span>
+          <h2>{t('partners.advantagesTitle')}</h2>
+          <div className="trust-grid">
+            {['certified', 'nda', 'support'].map((k) => (
+              <div className="trust-card" key={k}>
+                <h3>{t(`partners.trust.${k}.title`)}</h3>
+                <p>{t(`partners.trust.${k}.text`)}</p>
+              </div>
             ))}
           </div>
-          <Link to={`/${lng}/partners`} className="text-link">{t('partners.seeAll')}</Link>
         </div>
       </section>
-
+ 
       <section className="cta-band">
         <div className="container">
           <h2>{t('cta.title')}</h2>
@@ -92,3 +94,4 @@ export default function Home() {
     </>
   );
 }
+ 

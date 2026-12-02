@@ -18,7 +18,7 @@ const en = {
     seoDescription:
       '114xcoders builds custom software, websites, online stores, mobile apps, ERP and CRM systems, and Telegram bots, and offers UI/UX design, integrations, and ongoing support.',
     eyebrow: 'Software and IT services',
-    title: 'We build software for your business',
+    title: 'Digital solutions for your business',
     subtitle:
       'Websites, mobile apps, ERP systems and bots. We are with you at every step, from idea to launch.',
     why: {
@@ -80,6 +80,13 @@ const en = {
     title: 'Our partners',
     lead: 'Companies that trust us.',
     seeAll: 'All partners',
+    eyebrow: 'Trusted by businesses',
+    advantagesTitle: 'Our advantages',
+    trust: {
+      certified: { title: 'Certified experts', text: 'Our developers hold recognised industry certifications.' },
+      nda: { title: 'Confidential by default', text: 'We sign an NDA and protect your code and data.' },
+      support: { title: 'Warranty and support', text: 'Every project includes a bug-fix warranty and ongoing support.' },
+    },
     andOthers: 'and others.',
   },
   about: {
